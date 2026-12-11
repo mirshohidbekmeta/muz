@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2235"><meta name="description" content="FROSTORA — zamonaviy muzlatgichlar va sovutish texnikasi do‘koni.">
+  <title>FROSTORA — Sovuqlik san’ati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement"><span>❄</span> FROSTORA — uyingiz uchun mukammal sovuqlik <span class="announce-right">Yetkazib berish: O‘zbekiston bo‘ylab</span></div>
+<header class="site-header">
+  <div class="header-main wrap">
+    <a class="brand" href="#home" aria-label="FROSTORA bosh sahifa"><span class="brand-mark">F</span><span>FROSTORA<small>COOLING YOUR LIFE</small></span></a>
+    <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Muzlatgich modelini qidiring..." aria-label="Mahsulot qidirish"><kbd>ENTER</kbd></div>
+    <div class="header-actions">
+      <button class="icon-btn mobile-search-btn" id="mobileSearchBtn" aria-label="Qidiruv" title="Qidiruv">⌕</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Tun va kun rejimi" title="Tun / kun">◐</button>
+      <button class="icon-btn" id="profileBtn" aria-label="Profil" title="Profil">♙</button>
+      <a class="icon-btn favorite-link" href="#favorites" aria-label="Sevimlilar">♡<i id="favCount">0</i></a>
+      <a class="cart-pill" href="#cart" aria-label="Savatcha">Savatcha <b id="cartCount">0</b></a>
+      <select id="languageSelect" aria-label="Tilni tanlash"><option value="uz">UZ</option><option value="ru">RU</option><option value="en">EN</option></select>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish">☰</button>
+    </div>
+  </div>
+  <nav class="nav-bar"><div class="wrap nav-inner" id="navInner">
+    <a href="#home" data-i18n="home">Bosh sahifa</a><a href="#catalog" data-i18n="catalog">Katalog</a>
+    <a href="#catalog?category=two" data-i18n="two">Ikki kamerali</a><a href="#catalog?category=side" data-i18n="side">Side-by-side</a>
+    <a href="#catalog?category=freezer" data-i18n="freezer">Muzlatkichlar</a><a href="#catalog?category=showcase" data-i18n="showcase">Vitrinali</a>
+    <a href="#orders" data-i18n="orders">Buyurtmalar</a>
+  </div></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="footer"><div class="wrap footer-grid">
+  <div><a class="brand footer-brand" href="#home"><span class="brand-mark">F</span><span>FROSTORA<small>COOLING YOUR LIFE</small></span></a><p>Har bir uy uchun ishonchli sovuqlik, zamonaviy dizayn va qulay xarid.</p><div class="socials">◎　f　▶</div></div>
+  <div><h4>Do‘kon</h4><a href="#catalog">Barcha mahsulotlar</a><a href="#orders">Buyurtmalarim</a><a href="#favorites">Sevimlilar</a></div>
+  <div><h4>Yordam</h4><a href="#delivery">Yetkazib berish</a><a href="#warranty">Kafolat va servis</a><a href="#contact">Aloqa</a></div>
+  <div class="newsletter"><h4>Yangiliklardan xabardor bo‘ling</h4><p>Yangi modellar va maxsus takliflar haqida birinchilardan bo‘lib biling.</p><form id="newsletterForm"><label for="newsletterEmail">Email manzilingiz</label><div class="email-row"><input id="newsletterEmail" type="email" required placeholder="name@example.com"><button type="submit" aria-label="Obuna bo‘lish">→</button></div><small id="newsletterMsg" aria-live="polite">Obuna xizmati demo rejimida ishlaydi.</small></form></div>
+</div><div class="wrap footer-bottom"><span>© 2026 FROSTORA. Barcha huquqlar himoyalangan.</span><span>To‘lov xavfsizligi · Kafolat · Ishonchli servis</span></div></footer>
+<div id="modalRoot" aria-live="polite"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
